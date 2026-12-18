@@ -1,0 +1,72 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+env:
+  NEXT_TELEMETRY_DISABLED: "1"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    env:
+      NEXT_PUBLIC_BASE_PATH: /career-notes
+      NEXT_PUBLIC_SITE_URL: https://naomiyang613.github.io
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: "24"
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Test content and visibility rules
+        run: npm test
+      - name: Validate content and build static site
+        run: npm run build
+      - name: Check TypeScript
+        run: npm run typecheck
+      - name: Check exported links and assets
+        run: npm run check:static
+      - name: Audit mobile performance and accessibility
+        run: |
+          mkdir -p "$RUNNER_TEMP/preview"
+          ln -s "$GITHUB_WORKSPACE/out" "$RUNNER_TEMP/preview/career-notes"
+          python3 -m http.server 8080 --bind 127.0.0.1 --directory "$RUNNER_TEMP/preview" > "$RUNNER_TEMP/preview.log" 2>&1 &
+          for attempt in {1..20}; do curl -fsS http://127.0.0.1:8080/career-notes/ > /dev/null && break || sleep 1; done
+          npx lighthouse http://127.0.0.1:8080/career-notes/people/terence-reilly/ --chrome-flags="--headless --no-sandbox" --output=json --output-path="$RUNNER_TEMP/lighthouse.json" --quiet
+          node scripts/check-lighthouse.mjs "$RUNNER_TEMP/lighthouse.json"
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v5.0.1
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1

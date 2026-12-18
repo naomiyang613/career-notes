@@ -1,0 +1,452 @@
+{
+  "slug": "terence-reilly",
+  "status": "published",
+  "locale": "en",
+  "name": "Terence Reilly",
+  "industries": [
+    "Marketing",
+    "Consumer Brands"
+  ],
+  "currentTitle": "EVP & Chief Brand Officer",
+  "currentOrg": "Crocs, Inc.",
+  "currentRoleSourceIds": [
+    1,
+    3
+  ],
+  "summary": "A brand leader whose career connects Crocs’ marketing transformation, Stanley’s Quencher expansion, and a return to Crocs, Inc. to lead brand strategy.",
+  "summarySourceIds": [
+    1,
+    4
+  ],
+  "lastUpdated": "2026-12-18",
+  "avatar": {
+    "front": {
+      "src": "",
+      "alt": "Terence Reilly’s initials, TR",
+      "credit": "",
+      "license": "",
+      "sourceUrl": ""
+    },
+    "back": {
+      "src": "",
+      "alt": "Terence Reilly career profile",
+      "caption": "A career across Crocs, Stanley and HEYDUDE.",
+      "credit": "",
+      "license": "",
+      "sourceUrl": "",
+      "sourceIds": [
+        1,
+        4
+      ]
+    }
+  },
+  "education": [
+    {
+      "institution": "Northeastern University",
+      "degree": "Attended; later transferred",
+      "field": "",
+      "year": null,
+      "sourceIds": [
+        7
+      ]
+    },
+    {
+      "institution": "Rider University",
+      "degree": "Bachelor’s degree",
+      "field": "Communication",
+      "year": null,
+      "sourceIds": [
+        4
+      ]
+    }
+  ],
+  "career": [
+    {
+      "org": "MWW Group",
+      "title": "Account coordinator → account executive",
+      "start": "Early career",
+      "end": "Dates unverified",
+      "location": "New Jersey",
+      "summary": "Reilly describes beginning his career at this public-relations agency and later earning a promotion. Exact employment dates are not established.",
+      "uncertain": true,
+      "sourceIds": [
+        7
+      ]
+    },
+    {
+      "org": "American Express",
+      "title": "Marketing leadership; exact title unverified",
+      "start": "Early career · sequence unknown",
+      "end": "",
+      "location": "",
+      "summary": "Crocs’ biographical announcement identifies American Express among his earlier marketing employers. It does not specify his title, tenure, or where this role falls in his early-career sequence.",
+      "uncertain": true,
+      "sourceIds": [
+        2
+      ]
+    },
+    {
+      "org": "Prudential",
+      "title": "Vice President of Marketing",
+      "start": "Before 2013",
+      "end": "Dates unverified",
+      "location": "",
+      "summary": "Worked in marketing before moving into footwear. Exact start and end dates remain unverified.",
+      "uncertain": true,
+      "sourceIds": [
+        2,
+        7
+      ]
+    },
+    {
+      "org": "Footaction USA",
+      "title": "Director of Marketing",
+      "start": "Before 2013",
+      "end": "Dates unverified",
+      "location": "",
+      "summary": "Reilly recalls accepting a director role after serving as a vice president at Prudential, entering sneaker retail from financial services.",
+      "uncertain": true,
+      "sourceIds": [
+        7
+      ]
+    },
+    {
+      "org": "Famous Footwear",
+      "title": "Vice President of Marketing",
+      "start": "Before 2013",
+      "end": "Dates unverified",
+      "location": "",
+      "summary": "Led national marketing campaigns before joining Crocs. The cited company biography does not give exact employment dates.",
+      "uncertain": true,
+      "sourceIds": [
+        2
+      ]
+    },
+    {
+      "org": "Crocs, Inc.",
+      "title": "Senior Director of Americas Marketing",
+      "start": "2013",
+      "end": "2014",
+      "location": "",
+      "summary": "Crocs’ contemporaneous 2015 announcement dates his arrival to 2013. Its current company biography reports the same year.",
+      "uncertain": false,
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "org": "Crocs, Inc.",
+      "title": "Vice President of Global Marketing",
+      "start": "2014",
+      "end": "2015",
+      "location": "",
+      "summary": "Moved into global marketing leadership in 2014.",
+      "uncertain": false,
+      "sourceIds": [
+        2
+      ]
+    },
+    {
+      "org": "Crocs, Inc.",
+      "title": "Senior Vice President & Chief Marketing Officer",
+      "start": "2015",
+      "end": "2020",
+      "location": "Niwot, Colorado",
+      "summary": "Promoted in September 2015 to lead global marketing, including brand, advertising and social campaigns. His first Crocs tenure ended in 2020.",
+      "uncertain": false,
+      "sourceIds": [
+        2,
+        3
+      ]
+    },
+    {
+      "org": "Stanley",
+      "title": "President",
+      "start": "2020",
+      "end": "2024",
+      "location": "",
+      "summary": "Served from April 2020 to April 2024, between his two periods at Crocs, Inc.",
+      "uncertain": false,
+      "sourceIds": [
+        3
+      ]
+    },
+    {
+      "org": "Crocs, Inc. / HEYDUDE",
+      "title": "EVP & Brand President for HEYDUDE",
+      "start": "2024",
+      "end": "2025",
+      "location": "",
+      "summary": "Returned to Crocs, Inc. on April 29, 2024 to lead HEYDUDE, reporting to CEO Andrew Rees. Held the role until his May 2025 appointment as Chief Brand Officer.",
+      "uncertain": false,
+      "sourceIds": [
+        4,
+        5
+      ]
+    },
+    {
+      "org": "Crocs, Inc.",
+      "title": "EVP & Chief Brand Officer",
+      "start": "2025",
+      "end": "present",
+      "location": "",
+      "summary": "Oversees marketing and communications for Crocs and HEYDUDE. The current management page and 2026 proxy statement continue to identify him in this role.",
+      "uncertain": false,
+      "sourceIds": [
+        1,
+        3,
+        5
+      ]
+    }
+  ],
+  "turningPoints": [
+    {
+      "title": "A step back in title, a new direction",
+      "date": "Before 2013 · exact date unverified",
+      "summary": "Reilly’s move into footwear began with a change that looked like a step down on an organization chart. As he told The Wall Street Journal, he had become a marketing vice president in financial services but found the work unsatisfying. He left for a director of marketing position at Footaction. There he entered the intersecting worlds of sneakers, streetwear and entertainment, before going on to lead marketing at Famous Footwear. The episode connects two distinct chapters of his professional life: marketing financial products and building consumer footwear brands. The interview does not establish the exact year of the transition.",
+      "sourceIds": [
+        13
+      ],
+      "access": "free"
+    },
+    {
+      "title": "Turning a fan into a collaborator",
+      "date": "2018-11-01",
+      "summary": "Crocs announced its first product collaboration with Post Malone in November 2018, while Reilly was Chief Marketing Officer. The musician already wore Crocs, and Reilly said a tweet about the charms on his shoes had caught the company’s attention. Their limited-edition Dimitri Clog incorporated six custom charms, including references to Malone’s tattoos and personal branding. The announcement presented the partnership as an extension of an existing affinity for the product. It offers a concrete example from Reilly’s Crocs years of connecting a recognizable product with a creator who was already a customer.",
+      "sourceIds": [
+        6
+      ],
+      "access": "free"
+    },
+    {
+      "title": "Finding a broader audience for Stanley",
+      "date": "2020–2023",
+      "summary": "At Stanley, Reilly described an opportunity to take a familiar insulated bottle brand to new consumers. In his January 2024 Earned interview, he credited the earlier advocacy of The Buy Guide and discussed broadening the brand’s appeal through colorful Quenchers, creator partnerships and community investment. CreatorIQ reported that annual revenue reached $750 million in 2023, compared with roughly $70 million a few years earlier. These are reported company-scale figures, not a measurement of Reilly’s individual contribution. The account also connects the shift in audience to more prominent retail placement and collaborations, rather than attributing the whole expansion to one viral post.",
+      "sourceIds": [
+        8
+      ],
+      "access": "free"
+    },
+    {
+      "title": "A mandate spanning two brands",
+      "date": "2025-05",
+      "summary": "After returning to Crocs, Inc. to run HEYDUDE in April 2024, Reilly moved into a newly created Chief Brand Officer role announced in May 2025. The remit expanded from leading one brand to overseeing marketing and communications across both Crocs and HEYDUDE. The company described responsibilities that included creative direction, storytelling and the brands’ marketing visions. Reilly continued reporting to CEO Andrew Rees, while collaborating with the leadership of each brand. The change placed him in a shared brand-building role across the portfolio, following his earlier experience as Crocs’ marketing chief and Stanley’s president.",
+      "sourceIds": [
+        4,
+        5
+      ],
+      "access": "free"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Responding to a customer’s unexpected video",
+      "body": "In November 2023, a customer’s video showed a Stanley tumbler surviving a car fire. Reilly responded by offering to replace the vehicle. CreatorIQ’s subsequent interview reported that Stanley fulfilled the promise; Reilly framed the response around helping the customer.",
+      "quote": "",
+      "sourceIds": [
+        8
+      ],
+      "access": "free"
+    },
+    {
+      "title": "Bringing a familiar symbol to life",
+      "body": "In August 2026, Crocs introduced Niles, a mascot based on the crocodile symbol on its footwear. Reilly described the character as a way to tell stories beyond individual product launches. The launch included social-media teasers and a livestreamed reveal.",
+      "quote": "",
+      "sourceIds": [
+        11
+      ],
+      "access": "free"
+    }
+  ],
+  "media": [
+    {
+      "title": "How to Reinvent a Consumer Brand",
+      "outlet": "Harvard Business Review · IdeaCast",
+      "date": "2023-08-15",
+      "type": "podcast",
+      "duration": "",
+      "url": "https://hbr.org/podcast/2023/08/how-to-reinvent-a-consumer-brand",
+      "embeddable": false,
+      "sourceIds": [
+        9
+      ]
+    },
+    {
+      "title": "111 — Terence Reilly, Stanley",
+      "outlet": "CreatorIQ · Earned",
+      "date": "2024-01-10",
+      "type": "podcast",
+      "duration": "35 min",
+      "url": "https://podcasts.apple.com/gb/podcast/111-terence-reilly-stanley/id1504030691?i=1000641185715",
+      "embeddable": false,
+      "sourceIds": [
+        12
+      ]
+    },
+    {
+      "title": "Terence Reilly",
+      "outlet": "The Bob Lefsetz Podcast",
+      "date": "2025-03-27",
+      "type": "podcast",
+      "duration": "2 hr 3 min",
+      "url": "https://www.iheart.com/podcast/1119-the-bob-lefsetz-podcast-30806836/episode/terence-reilly-271100629/",
+      "embeddable": false,
+      "sourceIds": [
+        7
+      ]
+    },
+    {
+      "title": "How Crocs Turned ‘Ugly’ Into Cultural Cool",
+      "outlet": "ADWEEK · Marketing Vanguard",
+      "date": "2026-05-28",
+      "type": "podcast",
+      "duration": "",
+      "url": "https://shows.acast.com/cmo-moves/episodes/how-crocs-turned-ugly-into-cultural-cool-ft-cmo-terence-reil",
+      "embeddable": false,
+      "sourceIds": [
+        10
+      ]
+    }
+  ],
+  "publications": [],
+  "quickFacts": [
+    {
+      "label": "Education",
+      "value": "Bachelor’s degree in Communication, Rider University",
+      "sourceIds": [
+        4
+      ]
+    },
+    {
+      "label": "Current remit",
+      "value": "Marketing and communications for Crocs and HEYDUDE",
+      "sourceIds": [
+        5
+      ]
+    },
+    {
+      "label": "Stanley tenure",
+      "value": "April 2020–April 2024",
+      "sourceIds": [
+        3
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Management — Terence Reilly",
+      "publisher": "Crocs, Inc.",
+      "date": "",
+      "url": "https://investors.crocs.com/governance/management/default.aspx",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 2,
+      "title": "Crocs, Inc. Promotes Terence Reilly to Chief Marketing Officer",
+      "publisher": "Crocs, Inc.",
+      "date": "2015-09-16",
+      "url": "https://investors.crocs.com/news-and-events/press-releases/press-release-details/2015/Crocs-Inc-Promotes-Terence-Reilly-to-Chief-Marketing-Officer/default.aspx",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 3,
+      "title": "2026 Proxy Statement — Executive Officers",
+      "publisher": "Crocs, Inc. / U.S. SEC",
+      "date": "2026-04-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000020/crox-20260423.htm",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 4,
+      "title": "Crocs, Inc. Appoints Terence Reilly as EVP and President for the HEYDUDE Brand",
+      "publisher": "Crocs, Inc. / U.S. SEC",
+      "date": "2024-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1334036/000133403624000076/exhibit991pressrelease41624.htm",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 5,
+      "title": "Crocs, Inc. Appoints Terence Reilly to Chief Brand Officer Role",
+      "publisher": "Crocs, Inc.",
+      "date": "2025-05-21",
+      "url": "https://investors.crocs.com/news-and-events/press-releases/press-release-details/2025/Crocs-Inc--Appoints-Terence-Reilly-to-Chief-Brand-Officer-Role/default.aspx",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 6,
+      "title": "Post Malone Partners with Crocs to Reimagine the Classic Clog",
+      "publisher": "Crocs, Inc.",
+      "date": "2018-11-01",
+      "url": "https://investors.crocs.com/news-and-events/press-releases/press-release-details/2018/Post-Malone-Partners-with-Crocs-to-Reimagine-the-Classic-Clog/default.aspx",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 7,
+      "title": "Terence Reilly",
+      "publisher": "The Bob Lefsetz Podcast / iHeart",
+      "date": "2025-03-27",
+      "url": "https://www.iheart.com/podcast/1119-the-bob-lefsetz-podcast-30806836/episode/terence-reilly-271100629/",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 8,
+      "title": "How Stanley President Terence Reilly Skyrocketed the Brand’s Revenue From $70M to $750M by Chasing Hearts Over Wallets",
+      "publisher": "CreatorIQ",
+      "date": "2024-01-10",
+      "url": "https://www.creatoriq.com/blog/earned-podcast-ep-111-terence-reilly-stanley-cup-quencher-viral-car-fire-tiktok-influencer-marketing-crocs",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 9,
+      "title": "How to Reinvent a Consumer Brand",
+      "publisher": "Harvard Business Review",
+      "date": "2023-08-15",
+      "url": "https://hbr.org/podcast/2023/08/how-to-reinvent-a-consumer-brand",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 10,
+      "title": "How Crocs Turned ‘Ugly’ Into Cultural Cool ft. Chief Brand Officer Terence Reilly",
+      "publisher": "ADWEEK / Acast",
+      "date": "2026-05-28",
+      "url": "https://shows.acast.com/cmo-moves/episodes/how-crocs-turned-ugly-into-cultural-cool-ft-cmo-terence-reil",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 11,
+      "title": "Crocs Introduces Niles: New Mascot Launches a Bold New Era of Character-Driven Storytelling",
+      "publisher": "Crocs, Inc.",
+      "date": "2026-08-13",
+      "url": "https://investors.crocs.com/news-and-events/press-releases/press-release-details/2026/Crocs-Introduces-Niles-New-Mascot-Launches-a-Bold-New-Era-of-Character-Driven-Storytelling/default.aspx",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 12,
+      "title": "111 — Terence Reilly, Stanley",
+      "publisher": "CreatorIQ / Apple Podcasts",
+      "date": "2024-01-10",
+      "url": "https://podcasts.apple.com/gb/podcast/111-terence-reilly-stanley/id1504030691?i=1000641185715",
+      "accessed": "2026-12-18"
+    },
+    {
+      "id": 13,
+      "title": "Terence Reilly made Crocs and Stanley Cups cool. Can He do it again with HeyDude?",
+      "publisher": "The Wall Street Journal / Mint",
+      "date": "2025-03-24",
+      "url": "https://www.livemint.com/companies/people/terence-reilly-made-crocs-and-stanley-cups-cool-can-he-do-it-again-with-heydude-11742801432910.html",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "needsVerification": [
+    "Photo rights: no reusable licensed portrait or signature-moment photo was established. Keep initials until explicit editorial permission or an appropriate Creative Commons license is documented.",
+    "Crocs joining-date conflict: official 2015 release and current company biography say 2013. A December 18, 2025 NY Post article syndicated at https://www.aol.com/articles/man-behind-stanley-crocs-viral-110000006.html says 2011 and inaccurately assigns the Chief Brand Officer title at that time. Excluded as factual support under the no-tabloid rule; preserve this note for future correction research.",
+    "Dates for MWW Group, American Express, Prudential, Footaction and Famous Footwear remain unknown. Do not infer dates from age or career sequence.",
+    "The 2025 Bob Lefsetz interview mentions a medical-center job between the early PR and financial-services roles. Employer and formal role need reliable verification before publication.",
+    "No authored books, op-eds or papers were verified for this individual. Publication searches return namesakes, including a cigar executive and an academic; do not merge those records.",
+    "Stanley revenue is reported, not independently audited here. CreatorIQ reports $750 million for 2023 and roughly $70 million a few years prior; do not pin that baseline to 2019 without checking the underlying CNBC report. CNBC page was unavailable through the research browser.",
+    "Chief Brand Officer transition: the May 2025 8-K describes board approval effective May 16 while the May 21 press release and 2026 proxy use May 21. Use May 2025 rather than one exact day until reconciled.",
+    "Graduation year not established. Rider field appears as Communication in the 2024 appointment release and Communications in later corporate biographies; use the 2024 release wording without inferring the formal degree name."
+  ]
+}

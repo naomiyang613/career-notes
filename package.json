@@ -1,0 +1,33 @@
+{
+  "name": "career-notes",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack --hostname 127.0.0.1",
+    "validate:content": "node --import tsx scripts/validate-content.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "build": "npm run validate:content && next build --webpack",
+    "typecheck": "tsc --noEmit",
+    "check:static": "node scripts/audit-static.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7",
+    "fuse.js": "7.5.0"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2",
+    "tsx": "4.23.16",
+    "@types/node": "20.19.43",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/postcss": "4.3.5",
+    "lighthouse": "13.9.0"
+  },
+  "engines": {
+    "node": ">=22.19"
+  }
+}

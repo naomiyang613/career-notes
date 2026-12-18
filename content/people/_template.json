@@ -1,0 +1,26 @@
+{
+  "slug": "new-profile",
+  "status": "draft",
+  "locale": "en",
+  "name": "",
+  "currentTitle": "",
+  "currentOrg": "",
+  "summary": "",
+  "summarySourceIds": [],
+  "currentRoleSourceIds": [],
+  "lastUpdated": "",
+  "industries": [],
+  "avatar": {
+    "front": { "src": "", "alt": "", "credit": "", "license": "", "sourceUrl": "" },
+    "back": { "src": "", "alt": "", "caption": "", "credit": "", "license": "", "sourceUrl": "" }
+  },
+  "education": [],
+  "career": [],
+  "turningPoints": [],
+  "stories": [],
+  "media": [],
+  "publications": [],
+  "quickFacts": [],
+  "sources": [],
+  "needsVerification": []
+}

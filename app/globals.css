@@ -226,3 +226,5 @@ section[id],li[id],#top{scroll-margin-top:36px}
 .source-list a{font-size:.9375rem}
 .media-item h3{font-size:1rem}
 @media(max-width:600px){.site-header nav{font-size:.8125rem;gap:12px}.site-header nav a:last-child{max-width:91px}.site-header{gap:12px}.wordmark{font-size:1.35rem}.brand-icon{margin-right:7px}.profile-toc{gap:7px 18px}.filters button{padding-left:10px;padding-right:10px}.profile-card-body .eyebrow{font-size:.6875rem}.editorial-strip>span{font-size:.75rem}.editorial-strip{gap:10px 16px}.timeline-entry p:not(.timeline-role),.turning-card p,.story p{line-height:1.8}.site-footer p{font-size:.75rem}}
+
+[hidden]{display:none!important}

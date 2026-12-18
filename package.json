@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --webpack --hostname 127.0.0.1",
+    "dev": "node scripts/build-client.mjs && next dev --webpack --hostname 127.0.0.1",
     "validate:content": "node --import tsx scripts/validate-content.ts",
-    "test": "node --import tsx --test tests/*.test.ts",
-    "build": "npm run validate:content && next build --webpack",
+    "test": "node --import tsx --test tests/*.test.ts tests/*.test.mjs",
+    "build": "npm run validate:content && next build --webpack && node scripts/finalize-static.mjs",
     "typecheck": "tsc --noEmit",
     "check:static": "node scripts/audit-static.mjs",
     "preview": "node scripts/serve-preview.mjs"
@@ -26,7 +26,9 @@
     "@types/react-dom": "19.3.0",
     "tailwindcss": "4.3.5",
     "@tailwindcss/postcss": "4.3.5",
-    "lighthouse": "13.9.0"
+    "lighthouse": "13.9.0",
+    "esbuild": "0.28.2",
+    "parse5": "8.1.1"
   },
   "engines": {
     "node": ">=22.19"

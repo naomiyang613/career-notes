@@ -5,3 +5,4 @@ out/
 .env*
 .sites-runtime/
 .DS_Store
+public/site.js

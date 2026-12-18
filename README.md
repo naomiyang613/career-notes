@@ -15,7 +15,7 @@ npm ci
 npm run dev
 ```
 
-Open [the local development site](http://127.0.0.1:3000). The default local base path is empty; the GitHub Pages prefix is supplied by the deployment workflow.
+Open [the local development site](http://127.0.0.1:3000). The dev command builds the standalone interaction script before starting Next; restart it after editing `client/browser.ts`. The default local base path is empty; the GitHub Pages prefix is supplied by the deployment workflow.
 
 Run the checks before committing:
 
@@ -72,7 +72,8 @@ The seed profile deliberately keeps some early-career dates and the graduation y
 
 ```text
 app/                         Home, profile, methodology and not-found pages
-components/                  Search, flip card, citations and navigation
+components/                  Server-rendered search, flip card, citations and navigation
+client/browser.ts            Small standalone interaction bundle
 content/people/               One JSON file per profile; draft template
 lib/schema.ts                Zod schema, citation checks and public-data filtering
 lib/content.ts               Content loading and published-profile discovery
@@ -84,7 +85,7 @@ tests/                       Content and visibility checks
 .github/workflows/deploy.yml GitHub Pages build and deployment
 ```
 
-The application uses Next.js App Router, React and TypeScript with a static export; Tailwind is available for styling, Fuse.js powers client-side fuzzy search, and Zod validates the content. There is no database or server dependency at runtime.
+The application uses Next.js App Router, React and TypeScript with a static export; Tailwind is available for styling, Fuse.js powers client-side fuzzy search, and Zod validates the content. Next.js generates the HTML at build time. The final export removes its client navigation and hydration scripts, then adds a small standalone bundle for search, the flip card and section highlighting. Links use normal browser navigation. This keeps the editorial pages lightweight; there is no database or server dependency at runtime.
 
 `locale` supports `en` and `zh-CN` in the content schema, but routes and UI currently serve English. Adding Chinese requires a reviewed dictionary, translated content and locale-aware routing; setting the data field alone does not create a Chinese site. The current directory expects filenames to match slugs, so locale storage will also need extending for same-slug translations.
 
@@ -113,3 +114,7 @@ Keep the site origin separate from the repository prefix. Next.js bakes the pref
 Import the same repository into Vercel, use `npm ci` to install and `npm run build` to build, and publish the generated `out/` directory. Use the **Other** framework preset if configuring it as a plain static deployment. Set `NEXT_PUBLIC_SITE_URL` to your Vercel production origin and leave `NEXT_PUBLIC_BASE_PATH` empty. Rebuild after changing either value. The Pages workflow can remain in the repository if you want to maintain both deployments. See [Vercel’s build configuration guide](https://vercel.com/docs/builds/configure-a-build) for the framework, command and output-directory settings.
 
 The deployment workflow audits the profile with mobile Lighthouse through the compressed preview server and requires at least 90 in performance, accessibility, best practices and SEO. Performance and accessibility should be checked against the production export. A Lighthouse score of 90+ is a target, not a guarantee made by this README; scores depend on the tested build, device simulation and hosting environment.
+
+## Planned custom domain
+
+The intended custom domain is `careerstoryai.com`; it is not bound by this initial deployment. When connecting it, configure DNS and the domain in GitHub Pages, then change the build origin to `https://careerstoryai.com`, clear the `/career-notes` base path, and rebuild. Keep the current GitHub Pages configuration until domain setup is ready.

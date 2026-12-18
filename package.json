@@ -8,7 +8,8 @@
     "test": "node --import tsx --test tests/*.test.ts",
     "build": "npm run validate:content && next build --webpack",
     "typecheck": "tsc --noEmit",
-    "check:static": "node scripts/audit-static.mjs"
+    "check:static": "node scripts/audit-static.mjs",
+    "preview": "node scripts/serve-preview.mjs"
   },
   "dependencies": {
     "next": "16.5.3",

@@ -45,9 +45,7 @@ jobs:
         run: npm run check:static
       - name: Audit mobile performance and accessibility
         run: |
-          mkdir -p "$RUNNER_TEMP/preview"
-          ln -s "$GITHUB_WORKSPACE/out" "$RUNNER_TEMP/preview/career-notes"
-          python3 -m http.server 8080 --bind 127.0.0.1 --directory "$RUNNER_TEMP/preview" > "$RUNNER_TEMP/preview.log" 2>&1 &
+          node scripts/serve-preview.mjs > "$RUNNER_TEMP/preview.log" 2>&1 &
           for attempt in {1..20}; do curl -fsS http://127.0.0.1:8080/career-notes/ > /dev/null && break || sleep 1; done
           npx lighthouse http://127.0.0.1:8080/career-notes/people/terence-reilly/ --chrome-flags="--headless --no-sandbox" --output=json --output-path="$RUNNER_TEMP/lighthouse.json" --quiet
           node scripts/check-lighthouse.mjs "$RUNNER_TEMP/lighthouse.json"

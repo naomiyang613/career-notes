@@ -32,7 +32,7 @@ To inspect a production export locally, build with local URL settings and serve 
 
 ```sh
 NEXT_PUBLIC_BASE_PATH="" NEXT_PUBLIC_SITE_URL="http://127.0.0.1:8080" npm run build
-python3 -m http.server 8080 --bind 127.0.0.1 --directory out
+npm run preview
 ```
 
 Open [the exported site](http://127.0.0.1:8080). `next start` is not used for this static-export project.
@@ -112,4 +112,4 @@ Keep the site origin separate from the repository prefix. Next.js bakes the pref
 
 Import the same repository into Vercel, use `npm ci` to install and `npm run build` to build, and publish the generated `out/` directory. Use the **Other** framework preset if configuring it as a plain static deployment. Set `NEXT_PUBLIC_SITE_URL` to your Vercel production origin and leave `NEXT_PUBLIC_BASE_PATH` empty. Rebuild after changing either value. The Pages workflow can remain in the repository if you want to maintain both deployments. See [Vercel’s build configuration guide](https://vercel.com/docs/builds/configure-a-build) for the framework, command and output-directory settings.
 
-Performance and accessibility should be checked against the production export. A Lighthouse score of 90+ is a target, not a guarantee made by this README; scores depend on the tested build, device simulation and hosting environment.
+The deployment workflow audits the profile with mobile Lighthouse through the compressed preview server and requires at least 90 in performance, accessibility, best practices and SEO. Performance and accessibility should be checked against the production export. A Lighthouse score of 90+ is a target, not a guarantee made by this README; scores depend on the tested build, device simulation and hosting environment.
